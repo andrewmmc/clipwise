@@ -55,7 +55,7 @@
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
-    "jsdom": "^30.1.1",
+    "jsdom": "^31.0.1",
     "lefthook": "^2.2.2",
     "prettier": "^3.10.1",
     "tailwindcss": "^4.2.4",
